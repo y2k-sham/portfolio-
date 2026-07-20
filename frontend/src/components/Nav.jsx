@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 
 const items = [
   { label: "Work", href: "#work" },
-  { label: "Manifesto", href: "#manifesto" },
   { label: "Skills", href: "#skills" },
   { label: "Servers", href: "#servers" },
   { label: "Contact", href: "#contact" },

@@ -6,7 +6,6 @@ import SmoothScroll from "./components/SmoothScroll";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
-import Manifesto from "./components/Manifesto";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Servers from "./components/Servers";
@@ -18,7 +17,6 @@ const Home = () => (
     <Nav />
     <Hero />
     <Marquee />
-    <Manifesto />
     <Skills />
     <Projects />
     <Servers />
