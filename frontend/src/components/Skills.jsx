@@ -6,11 +6,9 @@ export default function Skills() {
     <section id="skills" data-testid="skills-section" className="px-6 md:px-10 py-28 md:py-40 border-t border-[var(--line-strong)]">
       <div className="flex items-end justify-between mb-14 md:mb-24">
         <div>
-          <p className="eyebrow">(02) Disciplines</p>
+          <p className="eyebrow">(01) Skills</p>
           <h2 className="mt-6 text-white text-4xl md:text-6xl leading-[0.92] tracking-tight">
-            Six ways I
-            <br />
-            get things made.
+            Skills.
           </h2>
         </div>
         <span className="hidden md:block text-white/40 text-[11px] tracking-[0.28em] uppercase">
