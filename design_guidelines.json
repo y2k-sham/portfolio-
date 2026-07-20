@@ -1,0 +1,86 @@
+{
+  "theme": "dark",
+  "colors": {
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "primary": "#FFFFFF",
+    "secondary": "#111111",
+    "border": "#333333",
+    "accent": "#FFFFFF"
+  },
+  "typography": {
+    "font_family": "'Coolvetica', 'Arial Black', sans-serif",
+    "font_weight": "bold",
+    "instructions": "Import Coolvetica from CDN in index.css: @import url('https://fonts.cdnfonts.com/css/coolvetica-2'); Apply font-family: 'Coolvetica', sans-serif; font-weight: bold; to all text elements globally to meet the 'Coolvetica Rg font in all of the website (this should be in bold)' requirement."
+  },
+  "visual_enhancers": {
+    "hero": "Large kinetic hero with a signature on-load moment (masked line-by-line reveal) for the name 'sham?'. Include subtle parallax or 3D hero moment.",
+    "marquee": "One slow editorial marquee with manifesto text or keywords (DEVELOPER • WEB DESIGNER • MINECRAFT PLUGINS • TOUCHDESIGNER).",
+    "images": "Treated deliberately (spotlight, clipped frames). Use CSS grayscale(100%) filter on images to strictly maintain the black and white theme.",
+    "textures": "Subtle noise overlay (grain) on the background.",
+    "cursor": "Custom inverted cursor or custom dot cursor that scales on hover."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scrolling": "lenis",
+    "instructions": "Use framer-motion for section scroll-reveals (e.g. whileInView with once: true) and micro-interactions. Use Lenis for smooth momentum scrolling. Implement masked line-by-line reveal for hero text (e.g. overflow: hidden wrapping motion.div with y: '100%' -> y: 0)."
+  },
+  "components": {
+    "Hero": "Kinetic typography for 'sham?', line-by-line reveal, full screen height.",
+    "About": "Numbered manifesto chapters. Dark editorial imagery.",
+    "Skills": "Grid or list of skills: web design & development, minecraft plugins (java), json ui (minecraft pe), Mediapipe(touch designer), ui ux, documentary editing.",
+    "Projects": "Showcase with placeholder cards (clipped frames, spotlight effect on hover, grayscale images).",
+    "Servers": "List or cards of 4-5 Discord servers staffed at, and Minecraft servers built.",
+    "Contact": "Functional contact form saving to backend DB. Social links: Discord, GitHub, Email, Twitter (X)."
+  },
+  "image_urls": {
+    "hero_abstract": {
+      "url": "https://images.unsplash.com/photo-1527576539890-dfa815648363?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzg0NTUyNjE5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract minimalist architecture for hero background or parallax element"
+    },
+    "project_1": {
+      "url": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Close-up code for Web Design / Plugin project placeholder"
+    },
+    "project_2": {
+      "url": "https://images.unsplash.com/photo-1703969083653-da62f9ea70af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxkZXZlbG9wZXIlMjBjb2RpbmclMjBkYXJrJTIwd29ya3NwYWNlfGVufDB8fHxibGFja19hbmRfd2hpdGV8MTc4NDU1MjYxOHww&ixlib=rb-4.1.0&q=85",
+      "description": "Dark workspace for Documentary Editing / UI UX project placeholder"
+    },
+    "project_3": {
+      "url": "https://images.unsplash.com/photo-1497604401993-f2e922e5cb0a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzg0NTUyNjE5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Glass building architecture for Mediapipe / TouchDesigner project placeholder"
+    },
+    "server_rack": {
+      "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxzZXJ2ZXIlMjByYWNrJTIwdGVjaG5vbG9neSUyMGRhdGElMjBjZW50ZXJ8ZW58MHx8fHwxNzg0NTUyNjQ5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Server rack technology for the Discord / Minecraft servers section"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Set up Lenis smooth scrolling in the main layout wrapper.",
+    "Use framer-motion for the kinetic 'sham?' hero reveal. Split the text and reveal line-by-line or letter-by-letter with a mask (overflow-hidden wrapper).",
+    "Ensure ALL text uses the 'Coolvetica' font and is BOLD. Import it in index.css.",
+    "Stick strictly to a black (#000000) and white (#FFFFFF) monochrome palette. No colored gradients.",
+    "Implement numbered manifesto chapters for the About section.",
+    "Add a slow editorial marquee.",
+    "Use clipped frames (sharp corners, intentional cropping) and spotlight hover effects for project cards.",
+    "Include a 'Servers' section detailing the 4-5 Discord servers staffed and Minecraft servers built.",
+    "Create a functional contact form with FastAPI backend integration.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Do not use generic centering for text; use intentional alignment (left-aligned large typography).",
+    "Apply CSS 'filter: grayscale(100%);' to all images to ensure they match the black-and-white theme."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "You MUST NOT apply universal transition. Eg: transition: all. Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container. Do not add .App { text-align: center; } in the css file.",
+    "Always use modern button styles like sharp buttons with interaction animations & color relevant to the app style.",
+    "NEVER use AI assistant Emoji characters for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations separate good from extraordinary.",
+    "Use sonner for toasts, located in /app/src/components/ui/sonner.tsx or similar."
+  ]
+}
