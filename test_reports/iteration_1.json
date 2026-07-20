@@ -1,0 +1,26 @@
+{
+  "summary": "Smoke tested both backend and frontend for sham? portfolio. All 3 backend endpoints (GET /api/, POST /api/contact valid + malformed, GET /api/contact) returned expected status codes. All requested data-testids render on the page (hero, nav, manifesto, skills, projects, servers, marquee, socials, footer). Contact form submit successfully hits POST /api/contact -> 200 and shows success toast; empty submit shows 'Please fill every field' validation toast.",
+  "tested_scope": ["frontend", "backend", "integration"],
+  "passed": [
+    "GET /api/ -> 200 {ok: true}",
+    "POST /api/contact valid -> 200 with id/created_at",
+    "POST /api/contact malformed email -> 400 Invalid email",
+    "GET /api/contact -> 200 returns list including seeded doc",
+    "Hero section renders with hero-line-1/2/3",
+    "Nav shows work/manifesto/skills/servers/contact + CTA",
+    "Marquee contains 'Developer' keyword",
+    "Manifesto chapters 01-04 present",
+    "Skills 01-06 present",
+    "Projects P01-P04 present",
+    "Servers S01-S05 present",
+    "Social links (discord/github/email/twitter) present",
+    "Footer sham? present",
+    "Contact form submits successfully -> 200, success toast shown",
+    "Empty contact form submit shows validation error toast"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
