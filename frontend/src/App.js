@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "sonner";
 
 import SmoothScroll from "./components/SmoothScroll";
-import Cursor from "./components/Cursor";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -30,9 +29,8 @@ const Home = () => (
 
 export default function App() {
   return (
-    <div className="App no-cursor">
+    <div className="App">
       <div className="grain-overlay" />
-      <Cursor />
       <SmoothScroll>
         <BrowserRouter>
           <Routes>

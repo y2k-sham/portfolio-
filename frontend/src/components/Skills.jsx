@@ -33,9 +33,6 @@ export default function Skills() {
             <span className="flex-1 text-white text-2xl md:text-5xl tracking-tight transition-transform duration-500 group-hover:translate-x-3">
               {s.label}
             </span>
-            <span className="hidden md:block text-white/50 text-sm tracking-[0.2em] uppercase">
-              {s.meta}
-            </span>
             <span className="text-white/60 text-2xl md:text-3xl transition-transform duration-500 group-hover:translate-x-2 group-hover:text-white">
               →
             </span>

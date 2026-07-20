@@ -1,10 +1,10 @@
 export const SKILLS = [
-  { id: "01", label: "Web Design & Development", meta: "React · CSS · Next" },
-  { id: "02", label: "Minecraft Plugins", meta: "Java · Spigot · Paper" },
-  { id: "03", label: "JSON UI", meta: "Minecraft: PE / Bedrock" },
-  { id: "04", label: "Mediapipe", meta: "TouchDesigner · Realtime" },
-  { id: "05", label: "UI / UX", meta: "Figma · Systems" },
-  { id: "06", label: "Documentary Editing", meta: "DaVinci · Premiere" },
+  { id: "01", label: "web designing & development" },
+  { id: "02", label: "minecraft plugins (java)" },
+  { id: "03", label: "json ui (minecraft pe)" },
+  { id: "04", label: "mediapipe (touch designer)" },
+  { id: "05", label: "ui ux" },
+  { id: "06", label: "documentary editing" },
 ];
 
 export const MANIFESTO = [

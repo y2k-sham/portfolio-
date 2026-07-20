@@ -34,14 +34,9 @@ export default function Nav() {
             </a>
           ))}
         </nav>
-        <a
-          href="#contact"
-          data-testid="nav-cta"
-          className="hidden md:inline-flex btn-sharp"
-        >
-          Say hi
-          <span className="arrow">→</span>
-        </a>
+        <span className="hidden md:inline-block text-[11px] tracking-[0.28em] uppercase text-white/50">
+          MMXXV
+        </span>
       </div>
       <div className="hair-x" />
     </motion.header>

@@ -31,17 +31,16 @@ html {
 
 body {
     margin: 0;
-    font-family: "Coolvetica", "Arial Black", Impact, sans-serif;
-    font-weight: 700;
+    font-family: "Coolvetica", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.005em;
     overflow-x: hidden;
-    cursor: none;
 }
 
-/* Enforce Coolvetica bold everywhere per user request */
+/* Coolvetica everywhere at readable weight */
 h1,
 h2,
 h3,
@@ -57,8 +56,8 @@ label,
 span,
 div,
 li {
-    font-family: "Coolvetica", "Arial Black", Impact, sans-serif;
-    font-weight: 700;
+    font-family: "Coolvetica", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
 }
 
 ::selection {
@@ -148,10 +147,7 @@ textarea:focus-visible {
 }
 
 /* Utility */
-.no-cursor,
-.no-cursor * {
-    cursor: none !important;
-}
+
 
 /* Sharp button */
 .btn-sharp {
