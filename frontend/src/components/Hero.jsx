@@ -12,9 +12,7 @@ const line = {
 export default function Hero() {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const yImg = useTransform(scrollYProgress, [0, 1], ["0%", "35%"]);
   const yText = useTransform(scrollYProgress, [0, 1], ["0%", "-12%"]);
-  const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
   return (
     <section
@@ -50,33 +48,18 @@ export default function Hero() {
             </motion.span>
           </span>
 
-          <div className="flex items-end justify-between gap-6 flex-wrap mt-2 md:mt-4">
-            <span className="mask-line">
-              <motion.span
-                className="block text-[10vw] md:text-[7.5vw]"
-                variants={line}
-                initial="hidden"
-                animate="show"
-                custom={1}
-                data-testid="hero-line-2"
-              >
-                builds
-              </motion.span>
-            </span>
-            <span className="mask-line">
-              <motion.span
-                className="block text-[10vw] md:text-[7.5vw] text-white/70 italic"
-                style={{ fontStyle: "italic" }}
-                variants={line}
-                initial="hidden"
-                animate="show"
-                custom={2}
-                data-testid="hero-line-3"
-              >
-                small worlds.
-              </motion.span>
-            </span>
-          </div>
+          <span className="mask-line">
+            <motion.span
+              className="block text-[10vw] md:text-[7.5vw] mt-2 md:mt-4"
+              variants={line}
+              initial="hidden"
+              animate="show"
+              custom={1}
+              data-testid="hero-line-2"
+            >
+              builds
+            </motion.span>
+          </span>
         </h1>
       </motion.div>
 
@@ -91,9 +74,7 @@ export default function Hero() {
             className="max-w-md text-white/70 text-sm md:text-base leading-relaxed"
             data-testid="hero-desc"
           >
-            Web design & development, Minecraft plugins in Java, JSON UI for Bedrock, realtime rigs
-            with Mediapipe + TouchDesigner, UI/UX systems, and documentary editing. One-person studio,
-            zero noise.
+            Web development, UI/UX, touch design, Java and React. One-person studio, zero noise.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -107,26 +88,6 @@ export default function Hero() {
           </motion.div>
         </div>
       </div>
-
-      {/* Parallax framed photo — spotlight/clipped */}
-      <motion.div
-        style={{ y: yImg, opacity }}
-        className="pointer-events-none absolute -right-6 top-24 md:top-32 w-[38vw] max-w-[440px] aspect-[3/4] hidden md:block"
-      >
-        <div className="relative w-full h-full">
-          <div className="absolute -inset-2 border border-white/20" />
-          <img
-            src="https://images.unsplash.com/photo-1527576539890-dfa815648363?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzg0NTUyNjE5fDA&ixlib=rb-4.1.0&q=85"
-            alt="architecture"
-            className="w-full h-full object-cover grayscale-img"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-          <div className="absolute bottom-3 left-3 right-3 flex justify-between text-[10px] tracking-[0.28em] uppercase text-white/80">
-            <span>Frame 01</span>
-            <span>35mm · b/w</span>
-          </div>
-        </div>
-      </motion.div>
     </section>
   );
 }

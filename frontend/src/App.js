@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "sonner";
@@ -12,9 +13,9 @@ import Servers from "./components/Servers";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-const Home = () => (
+const Home = ({ theme, onToggleTheme }) => (
   <main data-testid="home-page" className="relative">
-    <Nav />
+    <Nav theme={theme} onToggleTheme={onToggleTheme} />
     <Hero />
     <Marquee />
     <Skills />
@@ -26,13 +27,16 @@ const Home = () => (
 );
 
 export default function App() {
+  const [theme, setTheme] = useState("dark");
+  const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
+
   return (
-    <div className="App">
+    <div className={`App ${theme === "light" ? "light" : ""}`} data-testid="app-root">
       <div className="grain-overlay" />
       <SmoothScroll>
         <BrowserRouter>
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<Home theme={theme} onToggleTheme={toggleTheme} />} />
           </Routes>
         </BrowserRouter>
       </SmoothScroll>

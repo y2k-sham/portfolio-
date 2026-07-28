@@ -148,6 +148,40 @@ textarea:focus-visible {
 
 /* Utility */
 
+/* Light theme — clean monochrome inversion (site is pure b/w, no images) */
+.App.light {
+    filter: invert(1);
+}
+
+/* Glassified nav bar */
+.glass-nav {
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line-strong);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    background: transparent;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+.theme-toggle:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: translateY(-2px);
+}
+
 
 /* Sharp button */
 .btn-sharp {

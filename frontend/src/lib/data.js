@@ -1,10 +1,9 @@
 export const SKILLS = [
-  { id: "01", label: "web designing & development" },
-  { id: "02", label: "minecraft plugins (java)" },
-  { id: "03", label: "json ui (minecraft pe)" },
-  { id: "04", label: "mediapipe (touch designer)" },
-  { id: "05", label: "ui ux" },
-  { id: "06", label: "documentary editing" },
+  { id: "01", label: "web development" },
+  { id: "02", label: "ui/ux" },
+  { id: "03", label: "touch design" },
+  { id: "04", label: "java" },
+  { id: "05", label: "react" },
 ];
 
 export const MANIFESTO = [
@@ -30,40 +29,7 @@ export const MANIFESTO = [
   },
 ];
 
-export const PROJECTS = [
-  {
-    id: "P01",
-    title: "Iron Vault",
-    tag: "Minecraft Plugin · Java",
-    year: "2024",
-    image:
-      "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  },
-  {
-    id: "P02",
-    title: "PE:UI Kit",
-    tag: "JSON UI · Bedrock",
-    year: "2024",
-    image:
-      "https://images.unsplash.com/photo-1497604401993-f2e922e5cb0a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzg0NTUyNjE5fDA&ixlib=rb-4.1.0&q=85",
-  },
-  {
-    id: "P03",
-    title: "Palm Signal",
-    tag: "Mediapipe · TouchDesigner",
-    year: "2025",
-    image:
-      "https://images.unsplash.com/photo-1703969083653-da62f9ea70af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxkZXZlbG9wZXIlMjBjb2RpbmclMjBkYXJrJTIwd29ya3NwYWNlfGVufDB8fHxibGFja19hbmRfd2hpdGV8MTc4NDU1MjYxOHww&ixlib=rb-4.1.0&q=85",
-  },
-  {
-    id: "P04",
-    title: "Long Take",
-    tag: "Documentary · Edit",
-    year: "2023",
-    image:
-      "https://images.unsplash.com/photo-1527576539890-dfa815648363?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzg0NTUyNjE5fDA&ixlib=rb-4.1.0&q=85",
-  },
-];
+export const PROJECTS = [];
 
 export const SERVERS = [
   { id: "S01", name: "Nightwatch", role: "Head Moderator", type: "Discord", meta: "42k members" },
@@ -76,6 +42,6 @@ export const SERVERS = [
 export const SOCIALS = [
   { label: "Discord", href: "https://discord.com/users/sham", handle: "@sham" },
   { label: "GitHub", href: "https://github.com/sham", handle: "@sham" },
-  { label: "Email", href: "mailto:hello@sham.dev", handle: "hello@sham.dev" },
+  { label: "Email", href: "mailto:vrshoryz@gmail.com", handle: "vrshoryz@gmail.com" },
   { label: "Twitter / X", href: "https://x.com/sham", handle: "@sham" },
 ];
