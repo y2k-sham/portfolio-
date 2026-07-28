@@ -4,7 +4,6 @@ import { Sun, Moon } from "lucide-react";
 const items = [
   { label: "Work", href: "#work" },
   { label: "Skills", href: "#skills" },
-  { label: "Servers", href: "#servers" },
   { label: "Contact", href: "#contact" },
 ];
 

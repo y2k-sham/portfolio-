@@ -83,7 +83,6 @@ export default function Hero() {
             className="flex items-center gap-6 text-[11px] tracking-[0.28em] uppercase text-white/60"
           >
             <span data-testid="hero-scroll-hint">Scroll ↓</span>
-            <span>Reel 001</span>
             <span>MMXXV</span>
           </motion.div>
         </div>

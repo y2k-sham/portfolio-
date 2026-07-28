@@ -9,10 +9,8 @@ import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
-import Servers from "./components/Servers";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import Store from "./components/Store";
 
 const Home = ({ theme, onToggleTheme }) => (
   <main data-testid="home-page" className="relative">
@@ -21,7 +19,6 @@ const Home = ({ theme, onToggleTheme }) => (
     <Marquee />
     <Skills />
     <Projects />
-    <Servers />
     <Contact />
     <Footer />
   </main>
@@ -38,7 +35,6 @@ export default function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Home theme={theme} onToggleTheme={toggleTheme} />} />
-            <Route path="/store" element={<Store />} />
           </Routes>
         </BrowserRouter>
       </SmoothScroll>

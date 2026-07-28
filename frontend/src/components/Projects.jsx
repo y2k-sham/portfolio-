@@ -40,32 +40,8 @@ function PortfolioMock() {
   );
 }
 
-function StoreMock() {
-  return (
-    <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-between">
-      <div className="text-white/50 text-[10px] tracking-[0.24em] uppercase">MONO/STORE · SS25</div>
-      <div className="text-white leading-[0.85] tracking-tight text-[7vw] md:text-[4vw]">
-        Wear the
-        <br />
-        <span className="text-white/60 italic">absence of colour.</span>
-      </div>
-      <div className="grid grid-cols-3 gap-2">
-        {[1, 2, 3].map((n) => (
-          <div
-            key={n}
-            className="aspect-[3/4] border border-[var(--line-strong)] flex items-center justify-center"
-          >
-            <span className="text-white/10 text-3xl">0{n}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 const MOCKS = {
   P01: { node: <PortfolioMock />, url: "sham.dev" },
-  P02: { node: <StoreMock />, url: "mono.store" },
 };
 
 export default function Projects() {

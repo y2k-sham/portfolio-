@@ -22,17 +22,6 @@ export const PROJECTS = [
     desc: "This very site. A minimalist black & white portfolio built with React, Framer Motion and Lenis smooth scrolling. Kinetic type, glass navigation, a light/dark switch, and a fully functional contact form wired to a FastAPI + MongoDB backend.",
     stack: ["React", "Framer Motion", "Lenis", "FastAPI", "MongoDB"],
   },
-  {
-    id: "P02",
-    title: "Monochrome Store",
-    tag: "E-commerce · UI",
-    year: "2025",
-    image: "/projects/store.jpg",
-    href: "/store",
-    featured: false,
-    desc: "A same-themed e-commerce concept store — product grid, editorial detail and a monochrome checkout aesthetic.",
-    stack: ["React", "Tailwind"],
-  },
 ];
 
 export const SERVERS = [
