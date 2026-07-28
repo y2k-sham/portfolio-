@@ -8,9 +8,7 @@ export default function Servers() {
         <div className="col-span-12 md:col-span-5">
           <p className="eyebrow">(04) Communities</p>
           <h2 className="mt-6 text-white text-4xl md:text-6xl leading-[0.92] tracking-tight">
-            Rooms I&apos;ve
-            <br />
-            helped run.
+            Servers.
           </h2>
         </div>
         <div className="col-span-12 md:col-span-6 md:col-start-7 md:pl-10">

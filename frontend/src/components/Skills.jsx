@@ -24,12 +24,15 @@ export default function Skills() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.7, delay: i * 0.05, ease: [0.16, 1, 0.3, 1] }}
-            className="group flex items-center gap-6 py-6 md:py-8 cursor-none"
+            className="group flex items-center gap-6 py-6 md:py-8"
             data-testid={`skill-${s.id}`}
           >
             <span className="text-white/50 text-sm w-10">{s.id}</span>
             <span className="flex-1 text-white text-2xl md:text-5xl tracking-tight transition-transform duration-500 group-hover:translate-x-3">
               {s.label}
+            </span>
+            <span className="hidden md:block max-w-[280px] text-right text-white/50 text-xs tracking-[0.12em] uppercase leading-relaxed">
+              {s.meta}
             </span>
             <span className="text-white/60 text-2xl md:text-3xl transition-transform duration-500 group-hover:translate-x-2 group-hover:text-white">
               →

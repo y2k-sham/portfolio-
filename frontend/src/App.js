@@ -12,6 +12,7 @@ import Projects from "./components/Projects";
 import Servers from "./components/Servers";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Store from "./components/Store";
 
 const Home = ({ theme, onToggleTheme }) => (
   <main data-testid="home-page" className="relative">
@@ -37,6 +38,7 @@ export default function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Home theme={theme} onToggleTheme={toggleTheme} />} />
+            <Route path="/store" element={<Store />} />
           </Routes>
         </BrowserRouter>
       </SmoothScroll>
